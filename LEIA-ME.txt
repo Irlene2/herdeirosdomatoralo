@@ -1,0 +1,71 @@
+HERDEIROS DO MATO RALO - HTML, CSS E JAVASCRIPT PUROS
+
+COMO ABRIR
+
+Extraia o ZIP inteiro. Abra index.html no navegador.
+Nao precisa instalar Node, React, TypeScript ou executar uma compilacao.
+Para publicar, envie todo o conteudo desta pasta para a sua hospedagem.
+Os caminhos sao relativos e funcionam em uma subpasta do site.
+
+ARQUIVOS
+
+index.html               Conteudo, textos e caminhos das imagens.
+css/styles.css           Aparencia e adaptacao ao celular.
+js/script.js             Menu, contagem, filtros, formulario e video.
+imagens/logos/           Logomarca do cabecalho.
+imagens/grupo/           Foto da secao A FORCA DA NOSSA RAIZ.
+imagens/apoios/          Cinco logomarcas, alinhadas na mesma linha.
+videos/                  Video local alternativo.
+fontes/                  Fontes locais; licencas na subpasta licencas/.
+
+ONDE COLOCAR CADA IMAGEM
+
+Logo do topo:  imagens/logos/geracao-capoeira.png
+Foto do grupo: imagens/grupo/forca-da-nossa-raiz.png
+IMAGEM 01:     imagens/apoios/apoio-01.png
+IMAGEM 02:     imagens/apoios/apoio-02.png
+IMAGEM 03:     imagens/apoios/apoio-03.png
+IMAGEM 04:     imagens/apoios/apoio-04.png
+IMAGEM 05:     imagens/apoios/apoio-05.png
+
+Substitua os arquivos usando exatamente os mesmos nomes.
+Depois, recarregue a pagina (Ctrl+F5 para ignorar o cache).
+Nao e necessario alterar o JavaScript nem recompilar.
+
+As imagens do grupo e dos apoios sao marcadores PNG transparentes de
+1x1 pixel. Enquanto eles estiverem na pasta, o site mostra IMAGEM ou
+IMAGEM 01 a IMAGEM 05. Ao substituir um marcador por uma imagem real,
+o texto desaparece automaticamente. Se a imagem for removida ou nao
+abrir, o texto volta, sem mostrar um icone de imagem quebrada.
+
+A logo incluida e o arquivo que ja estava no projeto. Para usar a
+logomarca original do grupo, substitua geracao-capoeira.png pelo original.
+
+Se preferir JPG, WEBP ou SVG, copie o arquivo para a mesma pasta e
+atualize o atributo src da imagem correspondente em index.html.
+Nao renomeie apenas a extensao: exporte a imagem no formato desejado.
+Atualize tambem o texto alt com o nome do apoiador ou descricao da foto.
+As imagens sao exibidas sem filtros, deformacao ou corte.
+
+VIDEO E FONTES
+
+O video do YouTube precisa de internet e pode exigir uma pagina
+hospedada em HTTP/HTTPS. Quando o YouTube nao esta disponivel, o site
+usa videos/roda-capoeira.mp4, inclusive ao abrir index.html diretamente.
+O video e silencioso, tem botao de pausa e respeita a preferencia do
+navegador por movimento reduzido. Os creditos estao no rodape.
+As fontes estao incluidas e nao dependem do Google Fonts.
+
+CONFIRMACAO DE PRESENCA
+
+O formulario nao possui campo de e-mail.
+Os dados sao salvos somente no navegador deste dispositivo.
+Nao ha envio a um servidor ou a organizacao do evento.
+Use Apagar dados salvos para remove-los. A disponibilidade do
+armazenamento local depende das configuracoes do navegador.
+
+EDITAR O EVENTO
+
+Os textos e links ficam em index.html. As datas da contagem e do
+calendario ficam no inicio de js/script.js e em initCalendarLink().
+Ao trocar a data, atualize as datas no HTML e no JavaScript.
